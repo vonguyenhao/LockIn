@@ -62,16 +62,15 @@ Output:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 100 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-20T12:34:04.244Z  
+**Runtime:** 399 ms (beats 94.66%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-20T12:37:44.233Z  
 
 ```sql
 # Write your MySQL query statement below
-SELECT DISTINCT name
+SELECT name
 FROM Customer
 WHERE referee_id != 2 OR referee_id IS Null
-GROUP BY name
 ORDER BY name ASC;
 ```
 

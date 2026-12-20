@@ -55,15 +55,15 @@ Tweet 2 has length = 33. It is an invalid tweet.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 86 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-20T16:54:36.894Z  
+**Runtime:** 575 ms (beats 66.93%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-20T16:54:42.901Z  
 
 ```sql
 # Write your MySQL query statement below
 SELECT tweet_id
 FROM Tweets
-WHERE CHAR_LENGTH(content) >= 15;
+WHERE CHAR_LENGTH(content) > 15;
 
 ```
 

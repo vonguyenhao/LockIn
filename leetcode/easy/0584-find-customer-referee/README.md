@@ -64,11 +64,11 @@ Output:
 **Language:** SQL  
 **Runtime:** 80 ms  
 **Memory:** 0B  
-**Submitted:** 2026-12-20T12:21:34.488Z  
+**Submitted:** 2026-12-20T12:23:04.309Z  
 
 ```sql
 # Write your MySQL query statement below
-SELECT name
+SELECT DISTINCT name
 FROM Customer
 WHERE referee_id != 2 OR referee_id IS Null
 GROUP BY name;

@@ -58,13 +58,13 @@ The followers of 2 are {0,1}
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 77 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-31T14:27:19.200Z  
+**Runtime:** 468 ms (beats 82.63%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-31T14:27:24.860Z  
 
 ```sql
 # Write your MySQL query statement below
-select user_id, count(user_id) as follower_count
+select user_id, count(user_id) as followers_count
 FROM Followers
 group by user_id
 order by user_id asc
